@@ -1,0 +1,12 @@
+# credentials
+.env
+*.env
+.streamlit/secrets.toml
+
+# python / jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# saved models
+*.joblib
+*.pt
